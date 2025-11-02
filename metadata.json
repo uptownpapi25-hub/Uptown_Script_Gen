@@ -1,0 +1,5 @@
+{
+  "name": "Uptown Script Generator",
+  "description": "A tool to easily generate GSC scripts for Black Ops 3 custom zombies maps. Select features like buyable doors, keys, and player abilities, and get the code instantly.",
+  "requestFramePermissions": []
+}
